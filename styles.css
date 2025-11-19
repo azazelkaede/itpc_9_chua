@@ -1,0 +1,12 @@
+.img-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px;
+
+}
+.h1{
+    font-family: Arial;
+    font-size: 20px;
+}
